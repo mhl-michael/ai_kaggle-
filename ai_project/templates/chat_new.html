@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> chat page </title>
+  <!--
+    <style>
+        #chat-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            height: 200px;
+            overflow-y: scroll;
+            margin-bottom: 10px;
+        }
+        .message {
+            margin-bottom: 5px;
+</style>
+-->
+</head>
+<body>
+<div id="chat-box">
+    <!-- Chat messages will appear here -->
+</div>
+<form name="chat-form" id="chat-form">
+    <input type="text" name="message" id="chat-input" placeholder="Type a message...">
+    <button type="submit">Send</button>
+</form>
+<br><br>
+<a href="/"><h1>Home</h1></a>
+<script src="{{ url_for('static', filename='script1.js') }}"></script>
+</body>
+</html>
